@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>Color Memory — Match the Hues</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%2348dbfb'/></svg>" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <div id="app">
+    <div class="container">
+      <header>
+        <h1>Color Memory</h1>
+        <p class="subtitle">Match the hues</p>
+      </header>
+
+      <div class="game-info">
+        <div class="info-item"><span class="info-label">Moves</span><span id="moves-display" class="info-value">0</span></div>
+        <div class="info-item"><span class="info-label">Timer</span><span id="timer-display" class="info-value">0s</span></div>
+        <div class="info-item"><span class="info-label">Matches</span><span id="matches-display" class="info-value">0</span></div>
+        <div class="info-item"><span class="info-label">Score</span><span id="score-display" class="info-value">0</span></div>
+      </div>
+
+      <div class="grid-controls">
+        <button id="grid-4x4" class="grid-btn active">4×4</button>
+        <button id="grid-4x6" class="grid-btn">4×6</button>
+        <button id="grid-6x6" class="grid-btn">6×6</button>
+        <button id="new-game-btn" class="btn primary" style="margin-left:auto">New Game</button>
+      </div>
+
+      <div class="card-grid-container">
+        <div id="card-grid" class="card-grid"></div>
+        <canvas id="particle-canvas"></canvas>
+      </div>
+
+      <div id="game-over" class="game-over hidden">
+        <h2>🎉 Complete!</h2>
+        <p id="final-score"></p>
+        <button id="play-again-btn" class="btn primary">Play Again</button>
+      </div>
+    </div>
+
+    <div id="leaderboard" class="leaderboard">
+      <h3>Leaderboard</h3>
+      <ul id="leaderboard-list"></ul>
+    </div>
+
+    <footer>
+      <div class="quality-badge" id="quality-badge">HD</div>
+      <div class="fps-display" id="fps-display">-- FPS</div>
+    </footer>
+  </div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
